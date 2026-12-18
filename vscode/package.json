@@ -13,7 +13,7 @@
         "build": "vsxtools run"
     },
     "devDependencies": {
-        "vsxtools": "catalog:"
+        "vsxtools": "latest"
     },
     "engines": {
         "vscode": "^1.95.0"
